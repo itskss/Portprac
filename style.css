@@ -9,28 +9,46 @@ h4{
     color: aliceblue;
     font-weight: 50;
     text-align: left;
-    border: ;
+
     
 }
-.text-box {
-  top: 100px;
-  position: fixed;      /* pins the box to the screen */
-  left: 20px;         /* 20px from the right edge */
-  width: 500px;         /* width of the box */
-  padding: 15px;        /* space between the text and the box edge */
-  background-color: rgba(255, 255, 255, 0.8); /* white, slightly see-through */
-  border-radius: 10px;  /* rounded corners */
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);  /* soft shadow */
-}
-
-.text-box p {
-  margin: 0;            /* removes the paragraph's default extra space */
-  color: #333;          /* dark grey text */
-  font-family: Arial, sans-serif;
+.text {
+  top: 300px;
+  color: white;
+  position: fixed;   
+  left: 20px;        
+  width: 900px;        
+  padding: 16px;       
+  border-radius: 100px;  
+  box-shadow: 0 0px 10px rgba(255, 255, 255, 0.3); 
 }
 
 #skill{
     position: fixed;
     color: white;
-    top:290px;
+    left: 50px;
+    right: 900px;
+    top:430px;
+}
+.icon {
+  width: 35px;
+  height: 35px;
+  vertical-align: middle;   
+  margin-right: 8px;        
+}
+
+.social-link {
+  color: white;             
+  text-decoration: none;
+  font-size: 18px;
+  margin-right: 30px;  
+  position: relative;
+  top: 500px;
+  left:90px;
+}
+.icon:hover{
+    background-color: white;
+}
+.social-link:hover{
+  text-decoration: underline;
 }
