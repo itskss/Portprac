@@ -90,23 +90,26 @@ h4{
   margin-left: 100px;
   border-radius: 10px;
   border-style: solid;
+  border-width: 3px;;
   border-color: white;
   padding: 30px;
-  padding-top: 5px;
-  padding-bottom: 5px ;
+  padding-top: 4px;
+  padding-bottom: 7px ;
   text-align: center;
   font-family: "lexend", sans-serif;
+  
 }
 #b2{
   color: white;
   text-decoration: none;
   display: inline-block;
-  font-size: 30px;
+  font-size: 25px;
   border-radius: 10px;
   border-style: solid;
-  padding: 30px;
-  padding-top: 5px;
-  padding-bottom: 5px ;
+  border-width: 1px;
+  padding: 35px;
+  padding-top: 10px;
+  padding-bottom: 10px ;
   text-align: center;
   font-family: "lexend", sans-serif;
 }
@@ -114,9 +117,12 @@ h4{
   border-color: black;
   background-color: black;
   color: white;
+  box-shadow:0 0 25px 8px rgba(242, 227, 255, 0.8);
 }
 #b2:hover{
   border-color: white;
   background-color: black;
   color: white;
+  box-shadow:0 0 25px 8px rgba(242, 227, 255, 0.8);
+  
 }
