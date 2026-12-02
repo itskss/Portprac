@@ -13,9 +13,9 @@ h4{
     
 }
 .text {
-  top: 300px;
+  top: 200px;
   color: white;
-  position: fixed;   
+  position: relative;   
   left: 20px;        
   width: 900px;        
   padding: 16px;       
@@ -24,11 +24,11 @@ h4{
 }
 
 #skill{
-    position: fixed;
+    position: relative;
     color: white;
     left: 50px;
     right: 900px;
-    top:430px;
+    top:200px;
 }
 .icon {
   width: 35px;
@@ -43,7 +43,6 @@ h4{
   font-size: 18px;
   margin-right: 30px;  
   position: relative;
-  top: 500px;
   left:90px;
 }
 .icon:hover{
@@ -51,4 +50,11 @@ h4{
 }
 .social-link:hover{
   text-decoration: underline;
+}
+.pfp{
+  width: 400px;
+  position: relative;
+  margin-top: -100px;
+  margin-left: 440px;
+  border-radius: 1000px;
 }
