@@ -32,14 +32,17 @@ h4{
   margin-left: 20px;
   color: white;       
   max-width: 900px;        
-  padding: 16px;       
+  padding: 16px; 
+  padding-left: 50px;;      
   border-radius: 100px;  
   box-shadow: 0 0px 10px rgba(255, 255, 255, 0.3); 
+  font-family: "lexend", sans-serif;
 }
 
 #skill{
     color: white;
     margin-left: 50px;
+    font-family: "lexend", sans-serif;
 
 }
 .icon {
@@ -54,6 +57,7 @@ h4{
   text-decoration: none;
   font-size: 18px;
   margin-right: 30px;
+  font-family: "lexend", sans-serif;
 }
 .social-link:first-of-type {
   margin-left: 90px; 
@@ -70,10 +74,25 @@ h4{
   display:block;
   margin:40px auto;
   margin-left: 1000px;
-  margin-top:-300px;
+  margin-top:-400px;
   border-radius: 50%;
   transition: box-shadow 0.4s ease;
 }
 .pfp:hover{
   box-shadow:0 0 25px 8px rgba(138, 43, 226, 0.8);
+}
+#b1{
+  color: black;
+  text-decoration: none;
+  display: inline-block;
+  background-color: white;
+  font-size: 30px;
+  margin-left: 150px;
+  border-style: solid;
+  border-radius: 10px;
+  padding: 30px;
+  padding-top: 5px;
+  padding-bottom: 5px ;
+  text-align: center;
+  font-family: "lexend", sans-serif;
 }
