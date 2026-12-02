@@ -1,0 +1,5 @@
+#macos junk files
+.DS_Store
+
+#my private notes
+notes.txt
