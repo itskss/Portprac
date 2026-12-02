@@ -13,6 +13,11 @@ body{
   margin-left: 100px;
   font-family: "Pixelify Sans", sans-serif;
   font-weight: 500;
+  transition: text-shadow 0.4s ease;
+  width: fit-content;
+}
+#hi:hover{
+   text-shadow: 4px 4px 8px rgba(255, 255, 255, 0.5);
 }
 
 h4{
