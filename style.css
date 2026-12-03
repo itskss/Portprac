@@ -1,4 +1,7 @@
 
+*{
+  font-family: "Lexend", sans-serif;
+}
 body{
     background-image: url("image/bg2.jpg");
     background-size: cover;
@@ -133,9 +136,25 @@ h4{
   border-color: white;
   background-color: black;
   color: white;
-  box-shadow:0 0 25px 8px rgba(242, 227, 255, 0.8);
-  
+  box-shadow:0 0 25px 8px rgba(242, 227, 255, 0.8);  
 }
+
+.headline{
+  display:flex;
+  color: white;
+  align-items: center;
+  gap: 20px;
+  font-size: 25px;
+  margin: 10px;
+  margin-top: 20px;
+}
+.headline::before , .headline::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: white;
+}
+
 .variety {
   color: white;
   display: flex;
