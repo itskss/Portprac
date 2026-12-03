@@ -137,10 +137,12 @@ h4{
   
 }
 .variety {
+  color: white;
   display: flex;
   gap: 20px;
   justify-content: center;
   padding: 20px;
+  text-align: center;
 }
 
 .type {
