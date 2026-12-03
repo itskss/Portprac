@@ -136,3 +136,17 @@ h4{
   box-shadow:0 0 25px 8px rgba(242, 227, 255, 0.8);
   
 }
+.variety {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.type {
+  flex: 1;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
