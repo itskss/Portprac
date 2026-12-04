@@ -2,12 +2,44 @@
 *{
   font-family: "Lexend", sans-serif;
 }
+.navigation{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  background-color: rgba(0, 0, 0, 0.4); 
+}
+.name{
+    color: aliceblue;
+    font-weight: 50;
+    text-align: left;
+    
+}
+.navigation nav{
+  display: flex;
+  gap: 25px;
+  
+}
+.navigation nav a{
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  padding: 20px;
+  transition: background 0.3s;
+}
+.navigation nav a:hover {
+   background: rgba(255, 255, 255, 0.2)
+}
 body{
     background-image: url("image/bg2.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    margin: 0;
 }
 #hi{
   color: black;
@@ -33,13 +65,6 @@ body{
    text-shadow: 4px 4px 8px rgba(255, 255, 255, 0.5);
 }
 
-h4{
-    color: aliceblue;
-    font-weight: 50;
-    text-align: left;
-
-    
-}
 .text {
   margin-top: 20px;
   margin-left: 20px;
