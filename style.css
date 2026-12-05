@@ -200,13 +200,15 @@ body{
 .stack {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 20px;
   max-width: 800px;
-  margin: 40px auto;
+  margin:40px;
+
 }
 
 .block {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.1);
   border-radius: 15px;
   padding: 20px 30px;
   color: white;
