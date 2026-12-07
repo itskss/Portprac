@@ -182,7 +182,7 @@ body{
 
 .variety {
   color: white;
-  display: flex;
+  display:flex;
   gap: 20px;
   justify-content: center;
   padding: 20px;
